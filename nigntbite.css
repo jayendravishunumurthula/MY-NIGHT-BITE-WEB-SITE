@@ -1,0 +1,252 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+}
+/* title */
+
+/* Navbar */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:black;
+color:white;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:18px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+height: 50px;
+    width: 85px;
+    border: white solid 2px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+
+
+/* Hero Section */
+
+.hero{
+height:500px;
+background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero button{
+padding:12px 25px;
+background:red;
+border:none;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+
+/* Menu */
+
+.menu{
+padding:50px;
+text-align:center;
+}
+
+.menu-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+width:250px;
+border:1px solid #ddd;
+padding:10px;
+border-radius:10px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+
+/* About */
+
+.about{
+background:#f4f4f4;
+padding:40px;
+text-align:center;
+}
+
+
+/* Footer */
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+/* font */
+.font{
+font-family: 'Arial', sans-serif;
+font-size: 70%;
+font-weight: bolder;
+font-style: italic;
+/* color: red; */
+}
+.space{
+/* padding-bottom: 10%; */
+/* color: red; */
+font-style: italic;
+font-weight: 1000;
+}
+.store-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.store-buttons img{
+ width: 200px;
+ cursor: pointer;
+ transform: 0.3s;
+}
+.store-buttons img:hover{
+ transform: scale(1.1);
+}
+.features{
+    /* justify-content: center; */
+    text-align: center;
+    font-size: xx-large;
+    font-style: italic;
+    color: rgb(75, 59, 59);
+}
+.features img{
+    width: 100%;
+    height: 100%;
+}
+/* burger img */
+.banner{
+    /* background:url('https://nrzl4apc.knight-bite.com/main/res/index/media-banner-1.webp'); */
+    background-image: url(https://repository-images.githubusercontent.com/667859226/0158003b-0e9b-4c00-8642-8e427396584e);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    /* background-position: left; */
+    background-position: right;
+    background-size: cover;
+    /* padding-bottom: 50%; */
+}
+#banner-1{
+    text-align: center;
+    justify-content: center;
+    /* padding-top: 50%; */
+    /* padding-bottom: 50%; */
+    color:white;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 60px;
+    font-family: 'fredoka',sans-serif;
+    font-family: 'baloo'cursive;
+    letter-spacing: 2px;
+    line-height: 1.2;
+     margin-bottom: 50%;
+    } 
+.banner #banner-1{
+    padding-top: 20%;
+}
+.shake{
+    background: url(https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/297651741/original/85f4dd0743ef3bb86284bdfc537cbe14fb604407/create-your-logo-design.jpg);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.shake-1{
+    color: rgb(224, 19, 19);
+    text-align: center;
+    padding: 20%;
+    font-size: 60px;
+    font-weight: 700;
+    font-style: italic;
+    text-transform: uppercase;
+}
+/* .shake-2{
+    border: solid black 2px;
+    width: 150px;
+    height: 60px;
+    text-align: center;
+    margin-bottom: 200px;
+    
+}
+.shake .shake-2{
+    margin-bottom: 100%;
+} */
+
+/* <!-- contact us section --> */
+ .contact{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    text-align: center;
+ }
+ #a{
+    text-align: center;
+    font-size: 70px;
+    
+ }
+ .email-img{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    
+ }
+ .phone-img{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+ }
+ .span-1{
+   padding: 80px;
+   
+ }
+ .div-1{
+    border: solid white 2px;
+    width: 480px;
+    height: 480px;
+    padding: 76px;
+    margin-left: 500px;
+    background-color: #f4f4f4;
+    font-size: 20px;
+ }
